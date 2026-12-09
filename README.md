@@ -39,6 +39,16 @@ The sketch uses provisional raw thresholds of **330** for the capacitive probe a
 
 4. Open the generated `history.csv` in the repository folder. After the first Arduino status, the Mac requests history once. It sends back valid pump runs saved less than 72 hours ago. The full log stays on the Mac, and the Uno makes new watering decisions from fresh sensor readings.
 
+## Screenshots from the demo
+
+**Serial Monitor: status and sensor readings**
+
+![Serial Monitor captured from the demo recording](demo/serial-monitor-frame.jpg)
+
+**history.csv: saved sensor readings and timestamps**
+
+![History file captured from the demo recording](demo/history-csv-frame.jpg)
+
 ## Demo recordings
 
 - [Serial Monitor recording](demo/serial-monitor.mov) shows the Uno reporting Wait and sending raw sensor records.
